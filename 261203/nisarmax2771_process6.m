@@ -1,6 +1,6 @@
 load max2771_kpos.mat
 
-if (exist('kposstart')==0) kposstart=6701;       end;
+if (exist('kposstart')==0) kposstart=10701;       end;
 if (exist('filename')==0) filename='12cut.bin';end;
 if (exist('Nr')==0)       Nr=2501;              end;
 if (exist('P')==0)        P=2301;               end;

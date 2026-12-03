@@ -1,6 +1,7 @@
 # B210 + MAX2771 PocketSDR acquisition
 
 <img src="2026-12-03-221354_2704x1050_scrot.png">
+
 ## B210 recording
 
 The B210 stopped recording right at the time NISAR was broadcasting. Luckily
@@ -45,6 +46,10 @@ geographical coordinates projected map:
 
 ## MAX2771 PocketSDR recording
 
+Observations (X-axis is the time in seconds)
+
+<img src="max2771_3.png">
+
 ```
 octave> 35*24e6
 ans = 840000000
@@ -53,3 +58,4 @@ ans = 360000000
 cat 12.bin | head -c 840000000 | tail -c 360000000 > 12cut.bin
 ```
 
+<img src="max2771_3zoom.png">
